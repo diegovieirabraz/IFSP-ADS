@@ -1,0 +1,5 @@
+C:\repos\Command\publish\Command.exe
+C:\repos\Command\publish\Command.dll
+C:\repos\Command\publish\Command.deps.json
+C:\repos\Command\publish\Command.runtimeconfig.json
+C:\repos\Command\publish\Command.pdb

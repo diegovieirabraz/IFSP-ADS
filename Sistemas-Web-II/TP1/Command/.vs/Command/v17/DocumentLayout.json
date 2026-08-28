@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\repos\\Command\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|c:\\repos\\command\\command\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|solutionrelative:command\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|c:\\repos\\command\\command\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|solutionrelative:command\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|c:\\repos\\command\\command\\negocio\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|solutionrelative:command\\negocio\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|c:\\repos\\command\\command\\negocio\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|solutionrelative:command\\negocio\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|c:\\repos\\command\\command\\repositorio\\bookrepositoriocsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|solutionrelative:command\\repositorio\\bookrepositoriocsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|c:\\repos\\command\\command\\testes\\bookteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|solutionrelative:command\\testes\\bookteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|c:\\repos\\command\\command\\repositorio\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FBD322-FF9E-4BB0-8993-019419E2F72C}|Command\\Command.csproj|solutionrelative:command\\repositorio\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\repos\\Command\\Command\\Startup.cs",
+              "RelativeDocumentMoniker": "Command\\Startup.cs",
+              "ToolTip": "C:\\repos\\Command\\Command\\Startup.cs",
+              "RelativeToolTip": "Command\\Startup.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T01:19:52.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookTeste.cs",
+              "DocumentMoniker": "C:\\repos\\Command\\Command\\Testes\\BookTeste.cs",
+              "RelativeDocumentMoniker": "Command\\Testes\\BookTeste.cs",
+              "ToolTip": "C:\\repos\\Command\\Command\\Testes\\BookTeste.cs",
+              "RelativeToolTip": "Command\\Testes\\BookTeste.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAD4vxcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T23:42:26.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookRepositorioCSV.cs",
+              "DocumentMoniker": "C:\\repos\\Command\\Command\\Repositorio\\BookRepositorioCSV.cs",
+              "RelativeDocumentMoniker": "Command\\Repositorio\\BookRepositorioCSV.cs",
+              "ToolTip": "C:\\repos\\Command\\Command\\Repositorio\\BookRepositorioCSV.cs",
+              "RelativeToolTip": "Command\\Repositorio\\BookRepositorioCSV.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T23:21:00.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "C:\\repos\\Command\\Command\\Repositorio\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "Command\\Repositorio\\IBookRepository.cs",
+              "ToolTip": "C:\\repos\\Command\\Command\\Repositorio\\IBookRepository.cs",
+              "RelativeToolTip": "Command\\Repositorio\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T23:18:17.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\repos\\Command\\Command\\Negocio\\Author.cs",
+              "RelativeDocumentMoniker": "Command\\Negocio\\Author.cs",
+              "ToolTip": "C:\\repos\\Command\\Command\\Negocio\\Author.cs",
+              "RelativeToolTip": "Command\\Negocio\\Author.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T22:43:55.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\repos\\Command\\Command\\Negocio\\Book.cs",
+              "RelativeDocumentMoniker": "Command\\Negocio\\Book.cs",
+              "ToolTip": "C:\\repos\\Command\\Command\\Negocio\\Book.cs",
+              "RelativeToolTip": "Command\\Negocio\\Book.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvyMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T22:43:11.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\repos\\Command\\Command\\Program.cs",
+              "RelativeDocumentMoniker": "Command\\Program.cs",
+              "ToolTip": "C:\\repos\\Command\\Command\\Program.cs",
+              "RelativeToolTip": "Command\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T22:29:54.622Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
