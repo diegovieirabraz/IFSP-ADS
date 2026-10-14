@@ -1,0 +1,25 @@
+@model Produto
+
+<div class="campo">
+    <label asp-for="Nome"></label>
+    <input asp-for="Nome" />
+    <span class="erro" asp-validation-for="Nome"></span>
+</div>
+
+<div class="campo">
+    <label asp-for="Descricao"></label>
+    <textarea asp-for="Descricao" rows="4"></textarea>
+    <span class="erro" asp-validation-for="Descricao"></span>
+</div>
+
+<div class="campo">
+    <label asp-for="Preco"></label>
+    <input asp-for="Preco" />
+    <span class="erro" asp-validation-for="Preco"></span>
+</div>
+
+<div class="campo">
+    <label asp-for="QuantidadeEstoque"></label>
+    <input asp-for="QuantidadeEstoque" />
+    <span class="erro" asp-validation-for="QuantidadeEstoque"></span>
+</div>

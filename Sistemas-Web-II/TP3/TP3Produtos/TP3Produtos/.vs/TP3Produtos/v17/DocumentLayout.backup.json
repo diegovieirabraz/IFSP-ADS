@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Git\\IFSP-ADS\\Sistemas-Web-II\\TP3\\TP3Produtos\\TP3Produtos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2B7151-6656-C1DD-5565-CFB329400E95}|TP3Produtos.csproj|c:\\git\\ifsp-ads\\sistemas-web-ii\\tp3\\tp3produtos\\tp3produtos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2B7151-6656-C1DD-5565-CFB329400E95}|TP3Produtos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Git\\IFSP-ADS\\Sistemas-Web-II\\TP3\\TP3Produtos\\TP3Produtos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Git\\IFSP-ADS\\Sistemas-Web-II\\TP3\\TP3Produtos\\TP3Produtos\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-14T00:43:02.618Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+@model Produto
+@{
+    ViewData["Title"] = Model.Nome;
+}
+
+<h1>@Model.Nome</h1>
+
+<dl class="detalhes">
+    <dt>Descrição</dt>
+    <dd>@Model.Descricao</dd>
+    <dt>Preço</dt>
+    <dd>@Model.Preco.ToString("C")</dd>
+    <dt>Quantidade em estoque</dt>
+    <dd>@Model.QuantidadeEstoque</dd>
+</dl>
+
+<div class="botoes">
+    <a class="botao" asp-action="Editar" asp-route-id="@Model.Id">Editar</a>
+    <a asp-action="Index">Voltar à lista</a>
+</div>

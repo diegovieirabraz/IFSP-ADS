@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Gerenciador de Produtos</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="marca" asp-controller="Produtos" asp-action="Index">Gerenciador de Produtos</a>
+    </header>
+    <main class="conteudo">
+        @RenderBody()
+    </main>
+</body>
+</html>
