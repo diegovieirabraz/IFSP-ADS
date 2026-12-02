@@ -1,0 +1,71 @@
+@model List<ProdutoDto>
+@{
+    ViewData["Title"] = "Produtos";
+    var ptBR = new System.Globalization.CultureInfo("pt-BR");
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3 mb-0">Produtos</h1>
+    <a asp-action="Create" class="btn btn-primary">Novo produto</a>
+</div>
+
+@if (ViewBag.Erro != null)
+{
+    <div class="alert alert-danger">@ViewBag.Erro</div>
+}
+
+<div class="card shadow-sm">
+    <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle mb-0">
+            <thead class="table-light">
+                <tr>
+                    <th>Id</th>
+                    <th>Nome</th>
+                    <th class="text-end">Preço</th>
+                    <th>Status</th>
+                    <th>Cadastrado por</th>
+                    <th>Última alteração por</th>
+                    <th class="text-end">Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var p in Model)
+                {
+                    <tr>
+                        <td>@p.Id</td>
+                        <td>@p.Nome</td>
+                        <td class="text-end">@p.Preco.ToString("C2", ptBR)</td>
+                        <td>
+                            @if (p.Status)
+                            {
+                                <span class="badge bg-success">Ativo</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">Inativo</span>
+                            }
+                        </td>
+                        <td>@($"{p.NomeUsuarioCadastro} (id {p.IdUsuarioCadastro})")</td>
+                        <td>@($"{p.NomeUsuarioUpdate} (id {p.IdUsuarioUpdate})")</td>
+                        <td class="text-end text-nowrap">
+                            <a asp-action="Edit" asp-route-id="@p.Id" class="btn btn-sm btn-outline-primary">Editar</a>
+
+                            <form asp-action="AlterarStatus" asp-route-id="@p.Id" method="post" class="d-inline">
+                                <button type="submit" class="btn btn-sm btn-outline-warning">@(p.Status ? "Inativar" : "Ativar")</button>
+                            </form>
+
+                            <a asp-action="Delete" asp-route-id="@p.Id" class="btn btn-sm btn-outline-danger">Excluir</a>
+                        </td>
+                    </tr>
+                }
+
+                @if (!Model.Any())
+                {
+                    <tr>
+                        <td colspan="7" class="text-center text-muted py-4">Nenhum produto cadastrado.</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

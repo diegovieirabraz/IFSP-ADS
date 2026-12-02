@@ -1,0 +1,38 @@
+@model ProdutoDto
+@{
+    ViewData["Title"] = "Excluir produto";
+    var ptBR = new System.Globalization.CultureInfo("pt-BR");
+}
+
+<h1 class="h3 mb-3">Excluir produto</h1>
+
+<div class="card shadow-sm" style="max-width: 520px">
+    <div class="card-body">
+        <p class="text-danger">Tem certeza de que deseja excluir este produto? Esta ação não pode ser desfeita.</p>
+
+        <dl class="row mb-4">
+            <dt class="col-sm-4">Id</dt>
+            <dd class="col-sm-8">@Model.Id</dd>
+
+            <dt class="col-sm-4">Nome</dt>
+            <dd class="col-sm-8">@Model.Nome</dd>
+
+            <dt class="col-sm-4">Preço</dt>
+            <dd class="col-sm-8">@Model.Preco.ToString("C2", ptBR)</dd>
+
+            <dt class="col-sm-4">Status</dt>
+            <dd class="col-sm-8">@(Model.Status ? "Ativo" : "Inativo")</dd>
+
+            <dt class="col-sm-4">Cadastrado por</dt>
+            <dd class="col-sm-8">@Model.NomeUsuarioCadastro</dd>
+
+            <dt class="col-sm-4">Última alteração</dt>
+            <dd class="col-sm-8">@Model.NomeUsuarioUpdate</dd>
+        </dl>
+
+        <form method="post" asp-action="Delete" asp-route-id="@Model.Id">
+            <button type="submit" class="btn btn-danger">Excluir</button>
+            <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>

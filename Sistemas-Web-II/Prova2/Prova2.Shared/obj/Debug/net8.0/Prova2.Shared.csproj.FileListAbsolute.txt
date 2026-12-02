@@ -1,0 +1,11 @@
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\bin\Debug\net8.0\Prova2.Shared.deps.json
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\bin\Debug\net8.0\Prova2.Shared.dll
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\bin\Debug\net8.0\Prova2.Shared.pdb
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\obj\Debug\net8.0\Prova2.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\obj\Debug\net8.0\Prova2.Shared.AssemblyInfoInputs.cache
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\obj\Debug\net8.0\Prova2.Shared.AssemblyInfo.cs
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\obj\Debug\net8.0\Prova2.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\obj\Debug\net8.0\Prova2.Shared.dll
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\obj\Debug\net8.0\refint\Prova2.Shared.dll
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\obj\Debug\net8.0\Prova2.Shared.pdb
+C:\Users\Note\Downloads\Prova2\Prova2\Prova2.Shared\obj\Debug\net8.0\ref\Prova2.Shared.dll

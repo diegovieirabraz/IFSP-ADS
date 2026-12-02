@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TP3Produtos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b299bf7242c912b23ce1b7d5a34736ea070e09c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c430d450fed578db9edac4a513971c238b4324e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("TP3Produtos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TP3Produtos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
